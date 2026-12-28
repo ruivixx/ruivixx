@@ -56,20 +56,6 @@ const matheus = {
 ---
 
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-two-orcin-69.vercel.app/api?username=matheusruivo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=12&cache_seconds=1800" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats-two-orcin-69.vercel.app/api/top-langs/?username=matheusruivo&layout=compact&langs_count=8&theme=tokyonight&border_radius=12&cache_seconds=1800" alt="Top Languages" />
-</div>
-
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=matheusruivo&theme=tokyonight&border_radius=12" alt="GitHub Streak" />
-</div>
-
-
-
 <!-- Footer wave -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
