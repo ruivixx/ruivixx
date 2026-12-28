@@ -18,8 +18,7 @@ const matheus = {
   nome:        "Matheus Ruivo",
   paixão:      "Tecnologia & inovação",
   mentalidade: "Sempre aprender mais do que já sei hoje",
-  objetivo:    "Transformar ideias em código",
-  diversão:    ["tocar guitarra", "ouvir música", "praticar esportes"],
+  objetivo:    "Transformar ideias em código"
 };
 ```
 
