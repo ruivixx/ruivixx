@@ -53,8 +53,6 @@ const matheus = {
 
 </div>
 
----
-
 
 <!-- Footer wave -->
 <div align="center">
