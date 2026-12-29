@@ -51,6 +51,13 @@ const matheus = {
 
 </div>
 
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ruivixx&theme=shadow-purple&locale=pt_BR&mode=weekly" alt="GitHub Streak" /></a>
+</div>
 
 <!-- Footer wave -->
 <div align="center">
